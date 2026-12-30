@@ -1,0 +1,6 @@
+{
+  "name": "ACHIEVERS",
+  "description": "AI-powered educational productivity platform. Learn Smarter. Focus Deeper. Achieve More.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
